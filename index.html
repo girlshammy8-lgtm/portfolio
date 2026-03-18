@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Shammy, a passionate Web Developer.">
+    <title>Shammy - Web Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-text">SHAMMY</span>
+            </a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+                <button id="theme-toggle" aria-label="Toggle Light Mode">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-greeting"><span class="highlight">SHAMMY</span><br>WEB DEVELOPER</h1>
+                <p class="hero-tagline">I design and build beautiful websites using modern technologies.</p>
+                <div class="hero-actions">
+                    <a href="#gallery" class="btn primary-btn">View My Work</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://wa.me/255798633098" target="_blank" aria-label="WhatsApp" class="hero-social-icon"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" aria-label="LinkedIn" class="hero-social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="GitHub" class="hero-social-icon"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="Twitter" class="hero-social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram" class="hero-social-icon"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Shammy Profile" id="hero-img">
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg"></div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I am a dedicated web developer with skills in HTML, CSS, and JavaScript. I enjoy creating beautiful and functional websites.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section bg-light-alt">
+        <div class="container">
+            <h2 class="section-title">What I Do</h2>
+            <div class="services-grid">
+                <div class="service-card minimal-card">
+                    <div class="service-img-placeholder">
+                        <img src="frontend.jpg" alt="Frontend Development" class="service-img">
+                    </div>
+                    <h3>Frontend Development</h3>
+                    <p>Building responsive, fast, and interactive user interfaces using modern web technologies.</p>
+                </div>
+                <div class="service-card minimal-card">
+                    <div class="service-img-placeholder">
+                        <img src="ui_design.jpg" alt="UI/UX Design" class="service-img">
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Designing clean, intuitive, and modern user experiences that delight visitors.</p>
+                </div>
+                <div class="service-card minimal-card">
+                    <div class="service-img-placeholder">
+                        <img src="optimization.jpg" alt="Optimization" class="service-img">
+                    </div>
+                    <h3>Web Optimization</h3>
+                    <p>Ensuring websites are fast, accessible, and highly optimized for performance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Secondary School</h3>
+                        <h4>Kibosho Girls Secondary School</h4>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Primary School</h3>
+                        <h4>FM Foundation Primary School</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span><i class="fab fa-html5"></i> HTML</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="progress-bar-wrap">
+                        <div class="progress-bar" data-progress="95"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span><i class="fab fa-css3-alt"></i> CSS</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="progress-bar-wrap">
+                        <div class="progress-bar" data-progress="90"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span><i class="fab fa-js"></i> JavaScript</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress-bar-wrap">
+                        <div class="progress-bar" data-progress="85"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hobbies" class="section bg-light-alt">
+        <div class="container">
+            <h2 class="section-title">Hobbies</h2>
+            <div class="hobbies-grid">
+                <div class="hobby-card"><i class="fas fa-film"></i><h3>Watching Movies</h3></div>
+                <div class="hobby-card"><i class="fas fa-futbol"></i><h3>Playing Football</h3></div>
+                <div class="hobby-card"><i class="fas fa-gamepad"></i><h3>Gaming</h3></div>
+                <div class="hobby-card"><i class="fas fa-book"></i><h3>Reading Novels</h3></div>
+                <div class="hobby-card"><i class="fas fa-music"></i><h3>Listening to Music</h3></div>
+                <div class="hobby-card"><i class="fas fa-paw"></i><h3>Pets</h3></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="gallery_1.png" alt="Gallery Image 1" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="gallery_2.png" alt="Gallery Image 2" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="gallery_3.png" alt="Gallery Image 3" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="Enlarged gallery view">
+    </div>
+
+    <section id="contact" class="section bg-light-alt">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="contact-wrapper">
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contact-form">
+                        <div class="input-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn primary-btn btn-full"><i class="fab fa-whatsapp" style="margin-right: 8px; font-size: 1.1em;"></i> Chat on WhatsApp</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="social-links">
+                        <a href="https://wa.me/255798633098" target="_blank" class="social-icon" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Shammy | Web Developer</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
